@@ -177,8 +177,8 @@ fun AiOrganizerScreen(
                                         Icon(Icons.Rounded.AutoAwesome, null)
                                         Spacer(modifier = Modifier.width(8.dp))
                                         Text(
-                                            if (aiState.hasScannedPhotos) "Re-Scan "$folderName" with AI"
-                                            else "Analyze "$folderName" with On-Device AI"
+                                            if (aiState.hasScannedPhotos) "Re-Scan '$folderName' with AI"
+                                            else "Analyze '$folderName' with On-Device AI"
                                         )
                                     }
                                 }

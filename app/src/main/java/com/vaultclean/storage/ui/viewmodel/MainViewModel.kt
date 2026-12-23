@@ -480,7 +480,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         viewModelScope.launch {
             val copiedOriginals = mediaRepository.copyItemsToFolder(items, targetFolderName)
             if (copiedOriginals.isEmpty()) {
-                _snackbarMessages.emit("Could not move items to "$targetFolderName"")
+                _snackbarMessages.emit("Could not move items to '$targetFolderName'")
                 return@launch
             }
             _snackbarMessages.emit("Copied ${copiedOriginals.size} item(s) to $targetFolderName")

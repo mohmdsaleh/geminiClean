@@ -431,7 +431,7 @@ fun SwipeTriageScreen(
             existingFolders = activeFolders,
             onConfirm = { targetName, removeOriginals ->
                 onMoveSingleItem(topItem, targetName, removeOriginals)
-                onSwipeDecision(markForDelete = false)
+                onSwipeDecision(false)
             },
             onDismiss = { showMoveDialog = false }
         )
